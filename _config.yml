@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) settings for 88eggs.com.
+# README.md documents the repo; it is not a page of the site (#9 PVTI_lADOD779R84BuHgBzhOsHSc).
+exclude:
+  - README.md
